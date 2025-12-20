@@ -17,3 +17,9 @@ Este repositorio utiliza GitHub Pages para publicar ejemplos interactivos y docu
 2. Sube los archivos HTML generados a la carpeta raíz o a la carpeta `docs`, según tu configuración.
 3. Comprueba la URL asignada (`https://<tu-usuario>.github.io/<nombre-repo>/`) y verifica la navegación.
 4. Actualiza el contenido regularmente para reflejar nuevos ejemplos y proyectos.
+
+Enlaces directos a los ejemplos publicados:
+- [AED_Iris.html](https://heipry.github.io/recursos-python/AED_Iris.html)
+- [Analisis_restaurantes.html](https://heipry.github.io/recursos-python/Analisis_restaurantes.html)
+- [limpieza_encuesta.html](https://heipry.github.io/recursos-python/limpieza_encuesta.html)
+-  [prestashop_estadisticas.html](https://heipry.github.io/recursos-python/prestashop_estadisticas.html)
